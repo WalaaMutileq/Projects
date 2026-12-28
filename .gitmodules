@@ -2,3 +2,7 @@
 	path = Data-Science/Image-Classification-CNN/Met-Lens
 	url = https://github.com/WalaaMutileq/Met-Lens.git
 	branch = main
+[submodule "Barcelona-Airbnb-Analysis"]
+	path = Data-Science/EDA-Basics/Barcelona-Airbnb-Analysis
+	url = https://github.com/WalaaMutileq/Barcelona-Airbnb-Analysis.git
+	branch = main
